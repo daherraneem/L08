@@ -22,7 +22,7 @@ texts/            t1–t4: abstract, news item, idioms, facts (names, numbers, a
 runs/             t1-loop.md (first manual loop), orig/r1/r3.txt (step 6), log-A/B.jsonl (every intermediate text)
 results/          A.csv, B.csv, charts, human labels, confusion.md, ab.md, ab-diagnosis.md
 screenshots/      the lecturer checkpoints shown below
-prompts/          every prompt given to Claude Code, word for word, numbered 01–28
+prompts/          prompts given to Claude Code, word for word, numbered 01, 02, …
 noise.py          character / word noise (reproducible with a seed)
 judge_tools.py    levenshtein_sim (cosine_sim is null on this machine)
 run_loop.py       runs the grid: 4 texts × 5 noise conditions, 4 loops in parallel
