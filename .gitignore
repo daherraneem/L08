@@ -18,3 +18,6 @@ __pycache__/
 *secret*
 credentials*.json
 .claude/settings.local.json
+
+# Excel working copy of results/human.csv (duplicate)
+results/human.xlsx
