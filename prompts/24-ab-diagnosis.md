@@ -1,6 +1,6 @@
 # 24 - ab-diagnosis
 
-Note: Wrote results\ab-diagnosis.md from the existing logs (no new loops, versions\ unchanged). Finding: when both translate, A and B score the same; B's drop comes from 3 loops where a translator wrote a message instead of a translation, echoing B's own rules. Checklist never printed. Nothing corrected.
+Note: Wrote results\ab-diagnosis.md from the existing logs (no new loops, versions\ unchanged). Finding: when both translate, A and B score the same; B's drop comes from 3 loops where a translator wrote a message instead of a translation, echoing B's own rules. Checklist never printed. Corrected: two claims in the first draft overstated the difference (A also wrote messages and "here is the translation", but always before a real translation).
 
 Date: 2026-12-15 16:32 UTC, session 4e03421b
 
